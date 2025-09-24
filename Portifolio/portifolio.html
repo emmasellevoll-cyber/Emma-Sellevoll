@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emma Sellevoll – Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Ikonbibliotek -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+  <!-- Sticky toppmeny med brand + navigasjon + CTA -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><i class="fa-solid fa-star"></i><span>EMMA SELLEVOLL</span></a>
+
+      <nav aria-label="Hovedmeny">
+        <ul>
+          <li><a href="#om">Om meg</a></li>
+          <li><a href="#prosjekter">Prosjekter</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <a class="btn outline" href="mailto:emma.sellevoll@gmail.com"><i class="fa-regular fa-paper-plane"></i> Kontakt</a>
+        <a class="btn" href="CV-kopi.docx" download><i class="fa-solid fa-file-arrow-down"></i> Last ned CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="hovedinnhold">
+    <!-- HERO: portrett + navn + korte “chips” med egenskaper -->
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <!-- Venstre: bilde-kort -->
+        <div class="hero-portrait-left">
+          <div class="card">
+            <!-- Bytt filnavn om nødvendig; alt-tekst for tilgjengelighet -->
+            <img class="portrait" src="IMG_4096-kopi.jpg" alt="Portrett av Emma Sellevoll" />
+            <!-- Sosiale lenker (placeholder) -->
+            <div class="chipbar" aria-label="Sosiale lenker">
+              <a href="https://www.instagram.com/emmselle" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/emma-sellevoll-411512347" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Høyre: navn + undertittel + kort intro + verdichips -->
+        <div>
+          <h1 class="title">
+            <span class="first-letter">E</span><span class="rest">mma</span>
+            <span class="first-letter">S</span><span class="rest">ellevoll</span>
+          </h1>
+          <p class="subtitle">Informasjonsvitenskaps-student</p>
+          <p class="intro-text">
+            Jeg liker å oversette innsikt til enkle, brukervennlige løsninger. 
+            Med bakgrunn i informasjonsvitenskap kombinerer jeg dataforståelse, 
+            design og koding for å lage produkter som gir mening i hverdagen.
+          </p>
+
+          <!-- Korte egenskaper (ord) –  -->
+          <div class="star-skills" role="list">
+            <div class="star" role="listitem"><i class="fa-solid fa-star"></i> Nysgjerrig</div>
+            <div class="star" role="listitem"><i class="fa-solid fa-star"></i> Kreativ</div>
+            <div class="star" role="listitem"><i class="fa-solid fa-star"></i> Utforsker</div>
+            <div class="star" role="listitem"><i class="fa-solid fa-star"></i> Engasjert</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEKNISKE FERDIGHETER (chips) -->
+    <section id="cv" class="wrap">
+      <h2 class="section-title">Tekniske ferdigheter</h2>
+      <p class="section-intro">Metodene og verktøyene jeg bruker i prosjekter.</p>
+      <div class="skills">
+        <div class="tag"><i class="fa-solid fa-code"></i> Dataanalyse</div>
+        <div class="tag"><i class="fa-solid fa-users"></i></i> Agile / Scrum</div>
+        <div class="tag"><i class="fa-solid fa-image"></i> Webutvikling</div>
+        <div class="tag"><i class="fa-solid fa-brain"></i>Brukertesting</div>
+      </div>
+    </section>
+    
+     
+<!-- ================= Om meg ================= -->
+<section id="om" class="wrap about-section">
+  <div class="about-grid">
+
+    <!-- Venstre: slideshow --> 
+    <div class="container">
+      <div class="slide">
+
+        <div class="item" style="background-image: url('Skjermbilde 2025-09-24 kl. 20.59.35.png');">
+          <div class="content">
+            <div class="name"><i class="fa-solid fa-quote-left"></i>Motto</div>
+            <div class="des">“The best way to predict the future is to invent it.” – Alan Kay</div>
+          </div>
+        </div>   
+
+        <div class="item" style="background-image: url('Skjermbilde 2025-09-24 kl. 20.59.35.png');">
+          <div class="content">
+            <div class="name"><i class="fa-solid fa-chart-simple"></i>Programmering</div>
+            <div class="des">Erfaring med Frontend og Backend</div>
+            <div class="tag"><i class="fa-brands fa-html5"></i>HTML5</div>
+            <div class="tag"><i class="fa-brands fa-css3-alt"></i>CSS</div>
+            <div class="tag"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="tag"><i class="fa-brands fa-python"></i>Python</div>
+            <div class="tag"><i class="fa-solid fa-file-code"></i> JSON</div>
+            <div class="tag"><i class="fa-brands fa-java"></i>Java</div>
+            <div class="tag"><i class="fa-solid fa-database"></i> SQL</div>
+          </div>
+        </div>
+
+        <div class="item" style="background-image: url('Skjermbilde 2025-09-24 kl. 20.59.35.png');">
+          <div class="content">
+            <div class="name"><i class="fa-solid fa-person-running"></i>Interesser</div>
+            <div class="des">Utenom studier og prosjekter liker jeg å være aktiv og kreativ – det gir meg energi og inspirasjon også i arbeidet.</div>
+            <button>Tegning</button> <button>Løping</button><button>Reising</button><p></p><button>Langrenn</button> <button>Friluft</button><button>Fotografi</button>
+          </div>
+        </div> 
+
+        <div class="item" style="background-image: url('Skjermbilde 2025-09-24 kl. 20.59.35.png');">
+          <div class="content">
+            <div class="name"><i class="fa-solid fa-language"></i>Språk</div>
+            <div class="des"></div> 
+            <div class="tag">Norsk - Morsmål</div>
+            <p></p>
+            <div class="tag">Engelsk - Flytende</div>
+            <p></p>
+            <div class="tag">Spansk - Grunnleggende</div>
+          </div>
+        </div>
+
+        <div class="item" style="background-image: url('Skjermbilde 2025-09-24 kl. 20.59.35.png');">
+          <div class="content">
+            <div class="name"><i class="fa-solid fa-clock"></i>Tilgjengelighet</div>
+            <div class="des">
+              Ledig for sommerjobb / internship 2026
+              Tilgjengelig for deltids- og prosjektarbeid
+            </div>
+            <button>Fysisk og Remote</button>
+          </div>
+        </div>
+
+
+      </div>    
+      <div class="button">
+        <button class="prev" aria-label="Forrige">⬅</button>
+        <button class="next" aria-label="Neste">⮕</button>     
+      </div>
+    </div>
+ 
+
+    <!-- Høyre: Om meg-tekst -->
+    <div class="about-text" aria-labelledby="om-title">
+      <h2 class="section-title">★Om meg</h2>
+      <p>
+        Målrettet og løsningsorientert – jeg kombinerer teknisk innsikt og designforståelse for å håndtere komplekse utfordringer. Jeg trives i dynamiske team 
+        der jeg kan bidra med nytenkning, samarbeid og løsninger som både er funksjonelle og estetiske.
+      </p>
+    </div>
+  </div>
+  </div> <!-- slutt about-grid -->
+</section> <!-- slutt Om meg -->
+
+
+<!-- ================= Erfaring ================= -->
+<section id="erfaring" class="wrap experience-section">
+  <div class="exp-grid">
+    
+
+    <!-- VENSTRE: Tillitsverv -->
+    <aside class="roles" aria-labelledby="roles-title">
+      <h3 id="roles-title" class="section-title sub">Tillitsverv</h3>
+      <ul class="roles-list" role="list">
+        <li class="role-card">
+          <img class="role-logo" src="Skjermbilde 2025-09-23 kl. 21.57.06.png" alt="ENTER logo">
+          <div class="role-body">
+            <strong>ENTER – Sosialkomité</strong>
+            <div class="meta">Medlem • UiB</div>
+            <p class="role-desc">Planlegging og gjennomføring av sosiale arrangementer for informasjon- og mediavitenskap.</p>
+          </div>
+        </li>
+
+        <li class="role-card">
+          <img class="role-logo" src="skjermbilde 2025-09-23 kl. 21.37.00.png" alt="Samfunnsloggen logo">
+          <div class="role-body">
+            <strong>Samfunnsloggen – Leder</strong>
+            <div class="meta">Samfunnsvitenskapelig fakultet • UiB</div>
+            <p class="role-desc">Ansvar for aktivitetsplan, koordinering og gjennomføring på tvers av fakultetet.</p>
+          </div>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- HØYRE: Erfaring & utdanning -->
+    <aside class="timeline-wrap" aria-labelledby="timeline-title">
+      <h3 id="timeline-title" class="section-title sub">Erfaring & utdanning</h3>
+      <ol class="timeline" aria-label="Erfaring og utdanning">
+        <li class="t-item current">
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-content" tabindex="0">
+            <h4>Universitetet i Bergen – Informasjonsvitenskap</h4>
+            <small>Aug 2024 – d.d.</small>
+            <p>Fokus på teknologi, menneske–data-samspill, logikk og AI.</p>
+          </div>
+        </li>
+        <li class="t-item">
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-content" tabindex="0">
+            <h4>Cyberforsvaret – Militærtjeneste (CCR)</h4>
+            <small>Aug 2023 – Jun 2024</small>
+            <p>Struktur, samarbeid og sikkerhet i praksis.</p>
+          </div>
+        </li>
+        <li class="t-item">
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-content" tabindex="0">
+            <h4>Greverudåsen – Avlastningstjenesten</h4>
+            <small>Mai 2025 – Sep 2025</small>
+            <p>Tilkallingsvikar.</p>
+          </div>
+        </li>
+        <li class="t-item">
+          <div class="t-dot" aria-hidden="true"></div>
+          <div class="t-content" tabindex="0">
+            <h4>McDonald’s Nygårdkrysset – Opplæringsassistent</h4>
+            <small>Jan 2022 – Jul 2023</small>
+            <p>Opplæring og produksjon i høyt tempo.</p>
+          </div>
+        </li>
+      </ol>
+    </aside>
+
+  </div>
+</section>
+<!-- ================= Slutt Erfaring ================= -->
+
+
+      <!-- Modal: åpnes fra "Programmering"-kortet -->
+      <dialog id="stackModal" class="modal" aria-labelledby="stackTitle">
+        <form method="dialog" class="modal-card">
+          <header class="modal-header">
+            <h4 id="stackTitle">Teknologi & prosjekter</h4>
+            <button class="modal-close" aria-label="Lukk">✕</button>
+          </header>
+          <div class="modal-body">
+            <ul class="stack-list">
+              <li><strong>Python</strong> — data/ML-leker + skripting
+                <a href="#prosjekt-python" class="tag">Se prosjekt</a>
+              </li>
+              <li><strong>HTML/CSS</strong> — denne porteføljen
+                <a href="#prosjekt-portfolio" class="tag">Se repo</a>
+              </li>
+              <li><strong>Java</strong> — grunnleggende objektorientering
+                <span class="tag tag-muted">Øvingsoppg.</span>
+              </li>
+              <li><strong>SQL</strong> — spørringer & datamodellering
+                <span class="tag tag-muted">Kurs</span>
+              </li>
+            </ul>
+          </div>
+          <footer class="modal-footer">
+            <button class="btn">Lukk</button>
+          </footer>
+        </form>
+      </dialog>
+    </section>
+
+    <!-- PROSJEKTER -->
+    <section id="prosjekter" class="wrap">
+      <h2 class="section-title">★Prosjekter</h2>
+      <p class="section-intro">Et par skole- og sideprosjekter.</p>
+
+      <div class="grid">
+        
+
+        <!-- Prosjektkort 1 --> 
+        <article class="project">
+          <img src="Unknown.png" alt="Skjermbilde fra webprosjekt" />
+          <div class="p-body">
+            <span class="pill">Informasjonssystemer</span>
+            <h3>Plan-Norge</h3>
+            <p>Utviklet CRM- og marketing automation-løsninger med fokus på dialogsystemet. 
+              Prosjektet styrket brukervennlighet og samhandling med givere gjennom målrettet kommunikasjon. Karakter: A.</p>
+          </div>
+        </article>
+
+        <!-- Prosjektkort 2 -->
+        <article class="project">
+          <img src="Unknown.png" alt="Kode i editor" />
+          <div class="p-body">
+            <span class="pill">HCI</span>
+            <h3>Systemanalyse</h3>
+            <p>Analyserte og sammenlignet ulike systemer for studentaktiviteter. 
+              Arbeidet bestod i å vurdere løsninger og identifisere den mest brukervennlige og effektive. Karakter: A.</p>
+          </div>
+        </article>
+        <!-- Prosjektkort 3 -->
+        <article class="project">
+          <img src="Skjermbilde 2025-09-23 kl. 23.43.46.png" alt="Kode i editor" />
+          <div class="p-body">
+            <span class="pill">Backend</span>
+            <h3>Python</h3>
+            <p>Utviklet en applikasjon som prosesserte og analyserte store mengder værdata. Løsningen kombinerte databehandling og visualisering 
+              for å identifisere mønstre og avvik, med fokus på effektiv ressursbruk og en intuitiv presentasjon av komplekse resultater</p>
+          </div>
+        </article>
+
+        <!-- Prosjektkort 4 -->
+        <article class="project">
+          <img src="Skjermbilde 2025-09-24 kl. 00.06.43.png" alt="Wireframes" />
+          <div class="p-body">
+            <span class="pill">Frontend</span>
+            <h3>Nettside</h3>
+            <p>Utviklet en nettbutikk med funksjonalitet for salg av varer og enkel brukernavigasjon.</p>
+          </div>
+        </article>
+
+        <!-- Prosjektkort 5 -->
+        <article class="project">
+          <img src="Skjermbilde 2025-09-24 kl. 00.00.24.png" alt="Kode i editor" />
+          <div class="p-body">
+            <span class="pill">KI</span>
+            <h3>Robotmodelering</h3>
+            <p>Utviklet en modell der en robot kunne representere miljøet på et høyt abstraksjonsnivå gjennom rom, korridorer, dører og hindringer. Prosjektet fokuserte på kunnskapsrepresentasjon, 
+              logisk resonnement og hvordan komplekse omgivelser kan forenkles for automatisert beslutningstaking.</p>
+          </div>
+        </article>
+
+        <!-- Prosjektkort 6 -->
+        <article class="project">
+          <img src="Skjermbilde 2025-09-24 kl. 00.04.13.png" alt="Kode i editor" />
+          <div class="p-body">
+            <span class="pill">Datahåntering</span>
+            <h3>Logisk modellering</h3>
+            <p>Arbeidet med formelle metoder og matematisk logikk for å strukturere og analysere data. 
+              Prosjektet bestod i å utvikle en formell modell som kunne validere spørringer og bevise konsistens i datastrukturer.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="wrap">
+      <h2 class="section-title">Ta kontakt</h2>
+      <div class="contact">
+        <!-- Enkelt skjema – Netlify attribute for enkel hosting -->
+        <form netlify>
+          <label>
+            <span>Navn</span>
+            <input required name="name" placeholder="Ditt navn" />
+          </label>
+          <label>
+            <span>E-post</span>
+            <input required type="email" name="email" placeholder="navn@eksempel.no" />
+          </label>
+          <label>
+            <span>Melding</span>
+            <textarea required name="message" placeholder="Hei Emma…"></textarea>
+          </label>
+          <button class="btn" type="submit">★Send melding</button>
+        </form>
+
+        <!-- Kontaktinfo + sosiale lenker -->
+        <div>
+          <div class="card">
+            <p><strong>E-post:</strong> emma.sellevoll@gmail.com</p>
+            <p><strong>Tlf:</strong> +47 948 95 479</p>
+            <p><strong>Sted:</strong> Bergen, Oslo</p>
+            <div class="socials" aria-label="Sosiale lenker">
+              <a href="https://www.instagram.com/emmselle" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/emma-sellevoll-411512347" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer med dynamisk årstall (settes i script.js) -->
+  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Emma Sellevoll · Portfolio
+    </div>
+  </footer>
+
+  <!-- Last JS helt til slutt for å sikre at elementene finnes når koden kjører -->
+  <script src="script.js"></script>
+</body>
+</html>
